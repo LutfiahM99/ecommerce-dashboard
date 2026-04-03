@@ -43,7 +43,7 @@ def create_rfm_df(df):
 # Load cleaned data
 all_df = pd.read_csv("dashboard/main_data.csv")
 
-datetime_columns = ["order_purchase_timestamp", "order_delivered_customer_date"]
+datetime_columns = ["order_purchase_timestamp"]
 all_df.sort_values(by="order_purchase_timestamp", inplace=True)
 all_df.reset_index(inplace=True)
 
